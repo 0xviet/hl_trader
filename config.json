@@ -1,0 +1,5 @@
+{
+    "private_key": "0x2324156527a90d4d6efc5db772523fd68a346ed0dbc4127990b5703d9bccbd8c",
+    "default_leverage": 5,
+    "default_symbols": ["BTC", "ETH", "SOL"]
+}
